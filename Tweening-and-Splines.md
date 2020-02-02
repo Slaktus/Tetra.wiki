@@ -93,10 +93,10 @@ Splines assume float3 input and output and requires instances, so there are no s
 
 Splines and spline tweens support:
 
-+ Cubic beziers
-+ Quadratic beziers
-+ Catmull-Rom splines
-+ Straight lines
++ [Cubic beziers](https://github.com/Slaktus/Tetra/blob/master/Tetra/Splines/CubicBezierSplineSolver.cs)
++ [Quadratic beziers](https://github.com/Slaktus/Tetra/blob/master/Tetra/Splines/QuadraticBezierSplineSolver.cs)
++ [Catmull-Rom splines](https://github.com/Slaktus/Tetra/blob/master/Tetra/Splines/CatmullRomSplineSolver.cs)
++ [Straight lines](https://github.com/Slaktus/Tetra/blob/master/Tetra/Splines/StraightLineSplineSolver.cs)
 
 *__Usage:__*
 
