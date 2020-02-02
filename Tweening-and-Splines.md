@@ -33,8 +33,8 @@ float4Tween.Start();
 float4 nextValue = float4Tween.Update(delta);
 float4 arbitraryValue = float4Tween.SetElapsedTime(1.2f);
 
-//If a delay is set, the tween will be running and its elapsed time will 
-//increase but its value will not be changed until the elapsed time exceeds the delay.
+//If a delay is set, the tween will be running and its elapsed time will increase
+//but its value will not be changed until the elapsed time exceeds the delay.
 float4Tween.Update();
 float4 valueA = float4Tween.Update(delta);
 float4 valueB = float4Tween.Update(delta);
