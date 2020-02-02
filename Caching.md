@@ -13,4 +13,3 @@ PooledType pooledType = pool.Get();
 pool.Put(pooledType);
 ```
 [Home](https://github.com/Slaktus/Tetra/wiki)
----
