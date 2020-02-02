@@ -2,7 +2,7 @@ The command system is a messaging system that builds a command queue that can be
 
 Both routines and commands are independent of the entity and session management systems, but the recorder depends on the session management system – at least for now.
 
-_Usage:_
+**_Usage:_**
 ```C#
 public class Avatar : Entity, ICommandable
 {
