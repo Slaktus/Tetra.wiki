@@ -37,7 +37,7 @@ Quick overview of the features of the different colliders:
 _Note:_ Unrotated rectangles features an AABB-like collision test faster than polygon tests. Rotated rectangles are treated like polygons.
 
 #### Collide
-`Collide` features very simple generic interfaces for all its features. Types are resolved using pattern matching, and the interface _does what it says on the tin_. Collision is resolved directly without any broad or narrow phase candidate elimination, since it is assumed that you will be using the collision system if you want those features.
+`Collide` features very simple generic interfaces for all its features that resolves types using pattern matching. Collision is resolved directly without any broad or narrow phase candidate elimination, since it is assumed that you will be using the collision system if you want those features.
 
 _Usage:_
 ```C#
