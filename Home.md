@@ -1,7 +1,7 @@
 ## Table of contents
 
 + [Caching](https://github.com/Slaktus/Tetra/wiki/Caching)
-+ Collections
++ [Collections](https://github.com/Slaktus/Tetra/wiki/Collections)
 + 2D Collision detection and resolution
 + Command system
 + Entity and session management
