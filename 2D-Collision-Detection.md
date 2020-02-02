@@ -1,17 +1,16 @@
 A fast and simple collision detection system based on the separating axis theorem (SAT) that depends on [Unity's SIMD-optimized mathematics library](https://github.com/Unity-Technologies/Unity.Mathematics). It features a static class that resolves:
 
-+ AABB intersection
-+ Raycasting against colliders
-+ Point contained by AABB/collider
-+ Collider intersects another collider
-+ Collider contained by another collider
-+ Depenetration of two intersecting colliders
++ [Raycasting against lines and colliders](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Collide/Raycast.cs)
++ [Collider intersects another collider](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Collide/Intersects.cs)
++ [Collider or point contained by another collider](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Collide/ContainedBy.cs)
++ [Depenetration of two intersecting colliders](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Collide/Depenetrate.cs)
 
 for the following:
 
-+ Circles
-+ Polygons
-+ Rectangles
++ [AABB](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Colliders/AABB.cs)
++ [Circles](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Colliders/CircleCollider.cs)
++ [Polygons](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Colliders/PolygonCollider.cs)
++ [Rectangles](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Colliders/RectangleCollider.cs)
 
 It also features a collision system that groups colliders by a given type and uses a simple space partitioning broad phase and an AABB narrow phase to efficiently prune the number of tests necessary to determine intersection, depenetration and containment between sets of groups.
 
