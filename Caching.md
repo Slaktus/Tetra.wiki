@@ -1,5 +1,3 @@
-
-### Caching
 The only caching solution is a very simple generic pool. 
 
 #### Pool
