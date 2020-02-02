@@ -7,7 +7,7 @@
 + [Entity and session management](https://github.com/Slaktus/Tetra/wiki/Entity-Management)
 + [Game management](https://github.com/Slaktus/Tetra/wiki/Game-Management)
 + [Rendering](https://github.com/Slaktus/Tetra/wiki/Rendering)
-+ Splines
-+ Timing
-+ Tweening
-+ UI management
++ [Splines](https://github.com/Slaktus/Tetra/wiki/Splines)
++ [Timing](https://github.com/Slaktus/Tetra/wiki/Timing)
++ [Tweening](https://github.com/Slaktus/Tetra/wiki/Tweening)
++ [UI management](https://github.com/Slaktus/Tetra/wiki/UI-Management)
