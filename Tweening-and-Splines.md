@@ -33,7 +33,8 @@ float4Tween.Start();
 float4 nextValue = float4Tween.Update(delta);
 float4 arbitraryValue = float4Tween.SetElapsedTime(1.2f);
 
-//If a delay is set, the tween will be running and its elapsed time will increase but its value will not be changed until the elapsed time exceeds the delay.
+//If a delay is set, the tween will be running and its elapsed time will 
+//increase but its value will not be changed until the elapsed time exceeds the delay.
 float4Tween.Update();
 float4 valueA = float4Tween.Update(delta);
 float4 valueB = float4Tween.Update(delta);
@@ -54,7 +55,8 @@ bool4 comparison = valueA == valueB;
 if (!comparison.x || !comparison.y || !comparison.z || !comparison.w)
     Debug.Log("valueA and valueB are *NOT* equal!");
 
-//Pausing a tween prevents its update from incrementing the elapsed time or changing the value
+//Pausing a tween prevents its update from incrementing the elapsed time or 
+//changing the value
 float4Tween.Pause();
 valueA = float4Tween.Update(delta);
 valueB = float4Tween.Update(delta);
