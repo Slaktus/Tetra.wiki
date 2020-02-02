@@ -12,4 +12,4 @@ Pool<PooledType> pool = new Pool<Type>(() => new PooledType(), capacity)
 PooledType pooledType = pool.Get();
 pool.Put(pooledType);
 ```
-[Home](https://github.com/Slaktus/Tetra/wiki)
+[Back to table of contents](https://github.com/Slaktus/Tetra/wiki)
