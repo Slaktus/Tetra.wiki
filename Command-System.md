@@ -90,3 +90,4 @@ public class Avatar : Entity, ICommandable
     }
 }
 ```
+[Back to table of contents](https://github.com/Slaktus/Tetra/wiki)
