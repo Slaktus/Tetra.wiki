@@ -24,3 +24,4 @@ The session handles all the components necessary to drive a game:
 The session is managed by the `Game` layer, which is intended to construct all the dependencies the `Session` handles. The session features convenience methods for the command system, recorder, context/roster/entity stack, cameras and the collision system.
 
 The session is intended to restrict entities' access to the game system, promoting encapsulation by preventing the entities' from accessing most of the state in the game system. The Instead, the `Game` layer should observe the state of the session and contain the logic not directly related to entity behaviour.
+[Back to table of contents](https://github.com/Slaktus/Tetra/wiki)
