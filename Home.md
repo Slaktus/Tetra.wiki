@@ -4,7 +4,7 @@
 + [Collections](https://github.com/Slaktus/Tetra/wiki/Collections)
 + [2D Collision detection](https://github.com/Slaktus/Tetra/wiki/2D-Collision-Detection)
 + [Command system](https://github.com/Slaktus/Tetra/wiki/Command-System)
-+ Entity and session management
++ [Entity and session management](https://github.com/Slaktus/Tetra/wiki/Entity-Management)
 + Game management
 + Rendering
 + Splines
