@@ -1,4 +1,6 @@
-The command system is a messaging system that builds a command queue that can be dispatched to entities after all commands have been issued. Commands can optionally be recorded and supports playback via the session management system. The command system is built around a state machine-esque abstraction called a `Routine` which consumes commands to modify its state. The `Routine` is intended as a way to encapsulate behaviour, and the command system is a way to control behaviours and record their state changes.
+The command system is a messaging system that builds a command queue that can be dispatched to entities after all commands have been issued. Commands can optionally be recorded and supports playback via the session management system. 
+
+The command system is built around a state machine-esque abstraction called a `Routine` which consumes commands to modify its state. The `Routine` is intended as a way to encapsulate behaviour, and the command system is a way to control behaviours and record their state changes.
 
 Both routines and commands are independent of the entity and session management systems, but the recorder depends on the session management system – at least for now.
 
