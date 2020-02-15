@@ -19,13 +19,10 @@ All collider instances are zero-allocation after construction; simplicity and ze
 ##### Colliders
 Quick overview of the features of the different colliders:
 
-__*Base classes*__
 | AbstractCollider | ShapeCollider |
 |:---:|:---:|
 | Abstract base of all colliders | Abstract base of RectangleCollider and PolygonCollider |
 
-
-_Derived classes_
 | Feature | RectangleCollider | PolygonCollider | CircleCollider |
 |---|:---:|:---:|:---:|
 | AABB | Yes | Yes | Yes |
