@@ -16,7 +16,7 @@ It also features a [collision system](https://github.com/Slaktus/Tetra/blob/mast
 
 All collider instances are zero-allocation after construction; simplicity and zero-allocation have been prioritized over raw speed. Rotations are given in radians, and are destructive: Rotating a shape changes the list of points that constitutes the collision geometry, and so a second rotation of a shape rotates the already rotated shape, not the initial shape.
 
-#### Colliders
+##### Colliders
 Quick overview of the features of the different colliders:
 
 #### Base classes
