@@ -12,7 +12,7 @@ for the following:
 + [Polygons](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Colliders/PolygonCollider.cs)
 + [Rectangles](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Colliders/RectangleCollider.cs)
 
-It also features a collision system that groups colliders by a given type and uses a simple space partitioning broad phase and an AABB narrow phase to efficiently prune the number of tests necessary to determine intersection, depenetration and containment between sets of groups.
+It also features a [collision system](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/CollisionSystem.cs) that groups colliders by a given type and uses a simple space partitioning [broad phase](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Broadphase.cs) and an AABB [narrow phase](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Narrowphase.cs) to efficiently prune the number of tests necessary to determine intersection, depenetration and containment between sets of groups.
 
 All collider instances are zero-allocation after construction; simplicity and zero-allocation have been prioritized over raw speed. Rotations are given in radians, and are destructive: Rotating a shape changes the list of points that constitutes the collision geometry, and so a second rotation of a shape rotates the already rotated shape, not the initial shape.
 
