@@ -28,7 +28,7 @@ Quick overview of the features of the different colliders:
 | Feature | RectangleCollider | PolygonCollider | CircleCollider |
 |---|:---:|:---:|:---:|
 | AABB | Yes | Yes | Yes |
-| Scaling | No | Yes | Yes |
+| Scaling | Yes | No | Yes |
 | Rotation | Yes | Yes | No |
 | Set points | Yes | Yes | No |
 | Debug visualization | Yes | Yes | Yes |
