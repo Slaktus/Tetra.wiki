@@ -1,4 +1,4 @@
-Lightweight, bare-bones easing and tweening library that depends on [Unity's SIMD-optimized mathematics library](https://github.com/Unity-Technologies/Unity.Mathematics). Features a a static `Easing` class with public interfaces for easing and a set of tween classes for:
+Lightweight, bare-bones [easing and tweening library](https://github.com/Slaktus/Tetra/tree/master/Tetra/Tweening) that depends on [Unity's SIMD-optimized mathematics library](https://github.com/Unity-Technologies/Unity.Mathematics). Features a a static `Easing` class with public interfaces for easing and a set of tween classes for:
 
 + ints
 + floats
