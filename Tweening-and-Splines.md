@@ -99,6 +99,6 @@ Splines and spline tweens support:
 + [Straight lines](https://github.com/Slaktus/Tetra/blob/master/Tetra/Splines/StraightLineSplineSolver.cs)
 
 *__Usage:__*
-
+TODO
 
 [Back to table of contents](https://github.com/Slaktus/Tetra/wiki)
