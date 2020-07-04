@@ -80,7 +80,7 @@ The collision system is simple, and allows groups of colliders to be tested agai
 
 _Usage:_
 ```C#
-CollisionSystem collisionSystem = new CollisionSystem(gridSize: 10, int groupCount = 5);
+CollisionSystem collisionSystem = new CollisionSystem(gridSize: 10, groupCount: 5);
 
 collisionSystem.AddCollisionGroup<Trigger>();
 collisionSystem.AddCollisionGroup<Avatar>();
