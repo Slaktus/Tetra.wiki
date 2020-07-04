@@ -1,7 +1,7 @@
 A fast and simple collision detection system based on the [separating axis theorem](https://en.wikipedia.org/wiki/Hyperplane_separation_theorem#Use_in_collision_detection) that depends on [Unity's SIMD-optimized mathematics library](https://github.com/Unity-Technologies/Unity.Mathematics). It features a static class that resolves:
 
 + [Raycasting against lines and colliders](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Collide/Raycast.cs)
-+ [Collider intersects another collider](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Collide/Intersects.cs)
++ [Collider intersecting another collider](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Collide/Intersects.cs)
 + [Collider or point contained by another collider](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Collide/ContainedBy.cs)
 + [Depenetration of two intersecting colliders](https://github.com/Slaktus/Tetra/blob/master/Tetra/Collision2D/Collide/Depenetrate.cs)
 
