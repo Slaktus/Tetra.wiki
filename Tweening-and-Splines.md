@@ -91,7 +91,7 @@ Once a tween is instanced, all of its variables can be changed without allocatio
 
 Splines assume float3 input and output and requires instances, so there are no stand-alone solvers that can operate on a set of points. Spline instances can be be used by themselves or wrapped in a tween, and only require allocations when instantiated or rebuilt.
 
-Splines and spline tweens support:
+[Splines](https://github.com/Slaktus/Tetra/tree/master/Tetra/Splines) and spline tweens support:
 
 + [Cubic beziers](https://github.com/Slaktus/Tetra/blob/master/Tetra/Splines/CubicBezierSplineSolver.cs)
 + [Quadratic beziers](https://github.com/Slaktus/Tetra/blob/master/Tetra/Splines/QuadraticBezierSplineSolver.cs)
